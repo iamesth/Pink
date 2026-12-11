@@ -1,0 +1,1054 @@
+
+/* =====================================
+   CONFIGURACIÓN GENERAL
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --rosa: #f8dce5;
+    --rosa-claro: #fff6f8;
+    --rosa-fuerte: #d98ba5;
+    --vino: #79475b;
+    --texto: #634b55;
+    --blanco: #ffffff;
+    --borde: #efd2dc;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: var(--rosa-claro);
+    color: var(--texto);
+    line-height: 1.6;
+}
+
+/* =====================================
+   NAVEGACIÓN
+===================================== */
+
+header {
+    background: var(--blanco);
+    border-bottom: 1px solid var(--borde);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    max-width: 1200px;
+    margin: auto;
+    padding: 18px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar h1 {
+    color: var(--vino);
+    font-family: Georgia, serif;
+    font-size: 27px;
+    letter-spacing: 2px;
+}
+
+.navbar h1 span {
+    color: var(--rosa-fuerte);
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.menu button {
+    border: none;
+    background: transparent;
+    color: var(--texto);
+    font-size: 14px;
+    padding: 9px 11px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.menu button:hover {
+    color: var(--rosa-fuerte);
+}
+
+.menu-toggle {
+    display: none;
+    border: none;
+    background: transparent;
+    color: var(--vino);
+    font-size: 27px;
+    cursor: pointer;
+}
+
+/* =====================================
+   SECCIONES
+===================================== */
+
+.pagina {
+    display: none;
+    animation: aparecer 0.4s ease;
+}
+
+.pagina.activa {
+    display: block;
+}
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* =====================================
+   BOTONES GENERALES
+===================================== */
+
+.boton,
+.producto button,
+.promo-card button {
+    background: var(--vino);
+    color: var(--blanco);
+    border: 1px solid var(--vino);
+    padding: 12px 23px;
+    border-radius: 4px;
+    margin-top: 22px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.boton:hover,
+.producto button:hover,
+.promo-card button:hover {
+    background: var(--rosa-fuerte);
+    border-color: var(--rosa-fuerte);
+    transform: translateY(-2px);
+}
+
+/* =====================================
+   INICIO: ANUNCIO
+===================================== */
+
+.inicio-anuncio {
+    background: #79475b;
+    color: white;
+    text-align: center;
+    padding: 11px;
+    font-size: 11px;
+    letter-spacing: 3px;
+}
+
+/* =====================================
+   INICIO: PORTADA
+===================================== */
+
+.inicio-hero {
+    min-height: 570px;
+    padding: 65px 8%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 55px;
+    background: linear-gradient(120deg, #fff8fa, #f9e7ed);
+    overflow: hidden;
+}
+
+.inicio-texto {
+    max-width: 560px;
+}
+
+.inicio-etiqueta {
+    color: #bd718c;
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+.inicio-texto h2 {
+    font-family: Georgia, serif;
+    color: #79475b;
+    font-size: clamp(38px, 4.5vw, 58px);
+    line-height: 1.15;
+    margin: 22px 0;
+}
+
+.inicio-texto > p {
+    color: #735d65;
+    font-size: 16px;
+    max-width: 470px;
+    line-height: 1.9;
+}
+
+.inicio-botones {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 30px;
+}
+
+.inicio-boton,
+.inicio-boton-secundario {
+    padding: 15px 21px;
+    cursor: pointer;
+    font-size: 11px;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.inicio-boton {
+    background: #79475b;
+    border: 1px solid #79475b;
+    color: white;
+}
+
+.inicio-boton:hover {
+    background: #b97891;
+    border-color: #b97891;
+}
+
+.inicio-boton-secundario {
+    background: transparent;
+    border: 1px solid #79475b;
+    color: #79475b;
+}
+
+.inicio-boton-secundario:hover {
+    background: white;
+}
+
+.inicio-firma {
+    margin-top: 32px;
+    color: #a77b8b;
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: 15px;
+}
+
+/* FOTOGRAFÍAS DE PORTADA */
+
+.inicio-fotos {
+    position: relative;
+    min-height: 420px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.foto-principal {
+    width: 75%;
+    height: 400px;
+    border: 10px solid white;
+    box-shadow: 0 15px 35px rgba(121, 71, 91, 0.15);
+    transform: rotate(3deg);
+}
+
+.foto-principal img,
+.foto-secundaria img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.foto-secundaria {
+    position: absolute;
+    width: 42%;
+    height: 185px;
+    bottom: 0;
+    left: 0;
+    border: 8px solid white;
+    box-shadow: 0 10px 25px rgba(121, 71, 91, 0.16);
+    transform: rotate(-7deg);
+}
+
+.adorno-foto {
+    position: absolute;
+    color: #c77f9a;
+    font-size: 48px;
+}
+
+.adorno-uno {
+    top: 5px;
+    right: 7%;
+}
+
+.adorno-dos {
+    bottom: 20px;
+    right: 5%;
+}
+
+/* =====================================
+   INICIO: BENEFICIOS
+===================================== */
+
+.inicio-beneficios {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    padding: 35px 8%;
+    background: white;
+    text-align: center;
+    gap: 25px;
+    border-bottom: 1px solid #f0dce3;
+}
+
+.inicio-beneficios span {
+    font-size: 27px;
+    color: #c77f9a;
+}
+
+.inicio-beneficios h3 {
+    color: #79475b;
+    font-family: Georgia, serif;
+    font-size: 18px;
+    margin: 8px 0;
+}
+
+.inicio-beneficios p {
+    font-size: 13px;
+    color: #806b73;
+}
+
+/* =====================================
+   INICIO: ESENCIA
+===================================== */
+
+.inicio-esencia {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 65px;
+    padding: 90px 10%;
+    background: #fff8fa;
+}
+
+.esencia-imagen {
+    height: 390px;
+    overflow: hidden;
+    border: 10px solid white;
+    box-shadow: 0 12px 30px rgba(121, 71, 91, 0.12);
+}
+
+.esencia-imagen img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.esencia-texto > span,
+.inicio-titulo > span,
+.inicio-personalizado > div > span {
+    color: #bd718c;
+    letter-spacing: 3px;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.esencia-texto h2 {
+    color: #79475b;
+    font-family: Georgia, serif;
+    font-size: 36px;
+    line-height: 1.25;
+    margin: 18px 0;
+}
+
+.esencia-texto p {
+    color: #735d65;
+    line-height: 1.9;
+    font-size: 15px;
+}
+
+.esencia-texto button {
+    background: #79475b;
+    color: white;
+    border: none;
+    padding: 14px 22px;
+    margin-top: 25px;
+    cursor: pointer;
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+.esencia-texto button:hover {
+    background: #bd718c;
+}
+
+/* =====================================
+   INICIO: TÍTULOS
+===================================== */
+
+.inicio-titulo {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.inicio-titulo h2 {
+    color: #79475b;
+    font-family: Georgia, serif;
+    font-size: 36px;
+    margin: 12px 0;
+}
+
+.inicio-titulo p {
+    color: #806b73;
+    font-size: 14px;
+}
+
+/* =====================================
+   INICIO: COLECCIONES
+===================================== */
+
+.inicio-colecciones {
+    padding: 85px 7%;
+    background: white;
+}
+
+.colecciones-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.coleccion-card {
+    background: #fff6f8;
+    overflow: hidden;
+}
+
+.coleccion-card img {
+    width: 100%;
+    height: 340px;
+    object-fit: cover;
+    display: block;
+    transition: 0.5s;
+}
+
+.coleccion-card:hover img {
+    transform: scale(1.05);
+}
+
+.coleccion-info {
+    padding: 23px;
+    text-align: center;
+}
+
+.coleccion-info h3 {
+    color: #79475b;
+    font-family: Georgia, serif;
+    font-size: 22px;
+}
+
+.coleccion-info p {
+    color: #806b73;
+    font-size: 13px;
+    margin-top: 7px;
+}
+
+.coleccion-info button {
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid #bd718c;
+    color: #79475b;
+    padding: 9px 0;
+    margin-top: 15px;
+    cursor: pointer;
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+/* =====================================
+   INICIO: DESTACADOS
+===================================== */
+
+.inicio-destacados {
+    background: #fff3f6;
+    padding: 85px 7%;
+    text-align: center;
+}
+
+.destacados-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.destacado-card {
+    background: white;
+    padding: 12px 12px 22px;
+    border: 1px solid #f0dce3;
+    transition: 0.3s;
+}
+
+.destacado-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 25px rgba(121, 71, 91, 0.10);
+}
+
+.destacado-card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}
+
+.destacado-card h3 {
+    color: #79475b;
+    font-family: Georgia, serif;
+    font-size: 19px;
+    margin-top: 15px;
+}
+
+.destacado-card p {
+    font-size: 13px;
+    color: #806b73;
+    margin-top: 5px;
+}
+
+.destacado-card button {
+    background: #79475b;
+    color: white;
+    border: none;
+    padding: 11px 18px;
+    margin-top: 15px;
+    font-size: 10px;
+    letter-spacing: 1px;
+    cursor: pointer;
+}
+
+.destacado-card button:hover {
+    background: #bd718c;
+}
+
+.boton-ver-todo {
+    background: transparent;
+    border: 1px solid #79475b;
+    color: #79475b;
+    padding: 14px 25px;
+    margin-top: 40px;
+    cursor: pointer;
+    letter-spacing: 1px;
+    font-size: 11px;
+}
+
+.boton-ver-todo:hover {
+    background: #79475b;
+    color: white;
+}
+
+/* =====================================
+   INICIO: PERSONALIZACIÓN
+===================================== */
+
+.inicio-personalizado {
+    margin: 75px auto;
+    max-width: 1100px;
+    padding: 55px 7%;
+    background: linear-gradient(120deg, #f5dce5, #fff2f6);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+}
+
+.inicio-personalizado h2 {
+    color: #79475b;
+    font-family: Georgia, serif;
+    font-size: 35px;
+    margin: 12px 0;
+}
+
+.inicio-personalizado p {
+    max-width: 620px;
+    color: #735d65;
+    line-height: 1.8;
+}
+
+.inicio-personalizado button {
+    background: #79475b;
+    color: white;
+    border: none;
+    padding: 15px 22px;
+    margin-top: 22px;
+    cursor: pointer;
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+.inicio-personalizado button:hover {
+    background: #bd718c;
+}
+
+.personalizado-decoracion {
+    font-size: 100px;
+}
+
+/* =====================================
+   TÍTULOS DE OTRAS SECCIONES
+===================================== */
+
+.titulo-seccion {
+    text-align: center;
+    padding: 65px 20px 35px;
+}
+
+.titulo-seccion span {
+    color: var(--rosa-fuerte);
+    font-size: 32px;
+}
+
+.titulo-seccion h2 {
+    color: var(--vino);
+    font-family: Georgia, serif;
+    font-size: 35px;
+    margin: 8px 0;
+}
+
+.titulo-seccion p {
+    font-size: 15px;
+}
+
+/* =====================================
+   CATÁLOGO
+===================================== */
+
+.productos {
+    max-width: 1150px;
+    margin: auto;
+    padding: 20px 25px 85px;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.producto {
+    background: var(--blanco);
+    border: 1px solid var(--borde);
+    border-radius: 7px;
+    padding: 12px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.producto:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(121, 71, 91, 0.10);
+}
+
+.producto img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.producto h3 {
+    color: var(--vino);
+    font-family: Georgia, serif;
+    font-size: 18px;
+    margin-top: 13px;
+}
+
+.producto p {
+    font-size: 13px;
+    min-height: 42px;
+    margin-top: 5px;
+}
+
+.producto button {
+    margin-top: 13px;
+    padding: 10px 14px;
+    font-size: 13px;
+}
+
+/* =====================================
+   PROMOCIONES
+===================================== */
+
+.promociones {
+    max-width: 950px;
+    margin: auto;
+    padding: 20px 25px 85px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.promo-card {
+    background: var(--blanco);
+    border: 1px solid var(--borde);
+    padding: 45px 25px;
+    text-align: center;
+    border-radius: 7px;
+}
+
+.promo-card h3 {
+    color: var(--vino);
+    font-family: Georgia, serif;
+    font-size: 24px;
+    margin-bottom: 12px;
+}
+
+.promo-card p {
+    font-size: 14px;
+}
+
+/* =====================================
+   CONTACTO
+===================================== */
+
+.contacto {
+    max-width: 800px;
+    margin: auto;
+    padding: 100px 25px;
+    text-align: center;
+}
+
+.contacto span {
+    color: var(--rosa-fuerte);
+    font-size: 35px;
+}
+
+.contacto h2 {
+    color: var(--vino);
+    font-family: Georgia, serif;
+    font-size: 35px;
+    margin: 12px 0;
+}
+
+.contacto p {
+    max-width: 600px;
+    margin: auto;
+}
+
+/* =====================================
+   PIE DE PÁGINA
+===================================== */
+
+footer {
+    background: var(--vino);
+    color: var(--blanco);
+    text-align: center;
+    padding: 35px 20px;
+}
+
+footer h2 {
+    font-family: Georgia, serif;
+    letter-spacing: 3px;
+    margin-bottom: 8px;
+}
+
+footer p {
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+/* =====================================
+   RESPONSIVE
+===================================== */
+
+@media (max-width: 900px) {
+
+    .menu {
+        gap: 2px;
+    }
+
+    .menu button {
+        font-size: 12px;
+        padding: 8px 6px;
+    }
+
+    .productos {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 850px) {
+
+    .inicio-hero {
+        grid-template-columns: 1fr;
+        text-align: center;
+        padding: 55px 7%;
+    }
+
+    .inicio-texto {
+        margin: auto;
+    }
+
+    .inicio-texto > p {
+        margin: auto;
+    }
+
+    .inicio-botones {
+        justify-content: center;
+    }
+
+    .inicio-fotos {
+        max-width: 550px;
+        width: 100%;
+        margin: auto;
+    }
+
+    .inicio-esencia {
+        gap: 30px;
+        padding: 65px 7%;
+    }
+
+    .colecciones-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .coleccion-card:last-child {
+        grid-column: 1 / -1;
+        max-width: 500px;
+        width: 100%;
+        justify-self: center;
+    }
+
+    .destacados-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 650px) {
+
+    .navbar {
+        padding: 15px 20px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .menu {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: var(--blanco);
+        padding: 15px;
+        border-top: 1px solid var(--borde);
+        box-shadow: 0 8px 15px rgba(121, 71, 91, 0.08);
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .menu.mostrar {
+        display: flex;
+    }
+
+    .menu button {
+        font-size: 14px;
+        padding: 11px;
+        text-align: center;
+    }
+
+    .hero {
+        min-height: 430px;
+        padding: 55px 20px;
+    }
+
+    .hero h2 {
+        font-size: 36px;
+    }
+
+    .hero p:not(.subtitulo) {
+        font-size: 14px;
+    }
+
+    .tarjetas-inicio {
+        grid-template-columns: 1fr;
+        max-width: 400px;
+    }
+
+    .productos {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 13px;
+        padding: 15px 14px 60px;
+    }
+
+    .producto {
+        padding: 9px;
+    }
+
+    .producto img {
+        height: 155px;
+    }
+
+    .producto h3 {
+        font-size: 16px;
+    }
+
+    .producto p {
+        font-size: 12px;
+    }
+
+    .producto button {
+        font-size: 12px;
+        padding: 9px;
+    }
+
+    .titulo-seccion h2,
+    .contacto h2 {
+        font-size: 29px;
+    }
+
+    .promociones {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* =====================================
+   RESPONSIVE DE LA NUEVA PORTADA
+===================================== */
+
+@media (max-width: 600px) {
+
+    .inicio-anuncio {
+        font-size: 9px;
+        letter-spacing: 1px;
+    }
+
+    .inicio-hero {
+        padding: 50px 22px;
+    }
+
+    .inicio-texto h2 {
+        font-size: 39px;
+    }
+
+    .inicio-texto > p {
+        font-size: 14px;
+    }
+
+    .inicio-fotos {
+        min-height: 330px;
+    }
+
+    .foto-principal {
+        height: 310px;
+        width: 78%;
+    }
+
+    .foto-secundaria {
+        height: 140px;
+        width: 43%;
+    }
+
+    .inicio-beneficios {
+        grid-template-columns: 1fr;
+        padding: 35px 25px;
+        gap: 25px;
+    }
+
+    .inicio-esencia {
+        grid-template-columns: 1fr;
+        padding: 60px 25px;
+        gap: 30px;
+    }
+
+    .esencia-imagen {
+        height: 300px;
+    }
+
+    .esencia-texto h2 {
+        font-size: 30px;
+    }
+
+    .inicio-colecciones,
+    .inicio-destacados {
+        padding: 60px 20px;
+    }
+
+    .inicio-titulo h2 {
+        font-size: 29px;
+    }
+
+    .colecciones-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .coleccion-card:last-child {
+        grid-column: auto;
+    }
+
+    .coleccion-card img {
+        height: 300px;
+    }
+
+    .destacados-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .destacado-card {
+        padding: 8px 8px 15px;
+    }
+
+    .destacado-card img {
+        height: 145px;
+    }
+
+    .destacado-card h3 {
+        font-size: 16px;
+    }
+
+    .destacado-card p {
+        font-size: 11px;
+    }
+
+    .destacado-card button {
+        padding: 9px;
+        font-size: 9px;
+    }
+
+    .inicio-personalizado {
+        margin: 35px 15px;
+        padding: 35px 23px;
+    }
+
+    .inicio-personalizado h2 {
+        font-size: 29px;
+    }
+
+    .personalizado-decoracion {
+        display: none;
+    }
+}
+
+@media (max-width: 380px) {
+
+    .productos {
+        grid-template-columns: 1fr;
+        max-width: 300px;
+    }
+
+    .producto img {
+        height: 210px;
+    }
+
+    .hero h2 {
+        font-size: 31px;
+    }
+
+    .boton {
+        padding: 10px 15px;
+    }
+}

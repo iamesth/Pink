@@ -1,0 +1,507 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta name="google-site-verification" content="7iUZa-66G2JQV7Sm4EfTgeCU6VCGzAMlNbjTr88nGT4" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PINK ESTH | Flores y detalles artesanales</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <nav class="navbar">
+        <h1>PINK ESTH <span>♡</span></h1>
+
+        <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+        <div class="menu" id="menu">
+            <button onclick="mostrarSeccion('inicio')">Inicio</button>
+            <button onclick="mostrarSeccion('catalogo')">Catálogo</button>
+            <button onclick="mostrarSeccion('flores')">Flores</button>
+            <button onclick="mostrarSeccion('peluches')">Flores + peluches</button>
+            <button onclick="mostrarSeccion('llaveros')">Llaveros</button>
+            <button onclick="mostrarSeccion('regalos')">Otros regalos</button>
+            <button onclick="mostrarSeccion('contacto')">Contacto</button>
+        </div>
+    </nav>
+</header>
+
+<main>
+
+    <!-- INICIO -->
+    <section id="inicio" class="pagina activa">
+
+        <div class="inicio-anuncio">
+            ✿ DETALLES ÚNICOS, HECHOS A MANO CON AMOR ✿
+        </div>
+
+        <div class="inicio-hero">
+
+            <div class="inicio-texto">
+                <span class="inicio-etiqueta">BIENVENIDOS A PINK ESTH ♡</span>
+
+                <h2>Regala flores que duran y recuerdos que permanecen.</h2>
+
+                <p>
+                    Descubre nuestras flores de limpiapipas y detalles
+                    artesanales creados especialmente para sorprender,
+                    enamorar y hacer sonreír.
+                </p>
+
+                <div class="inicio-botones">
+                    <button class="inicio-boton" onclick="mostrarSeccion('catalogo')">
+                        DESCUBRIR COLECCIÓN →
+                    </button>
+
+                    <button class="inicio-boton-secundario" onclick="contactar()">
+                        HACER UN PEDIDO ♡
+                    </button>
+                </div>
+
+                <div class="inicio-firma">
+                    ♡ Pequeños detalles, grandes emociones.
+                </div>
+            </div>
+
+            <div class="inicio-fotos">
+                <div class="foto-principal">
+                    <img src="20.jpg" alt="Ramo artesanal de rosas">
+                </div>
+
+                <div class="foto-secundaria">
+                    <img src="18.jpg" alt="Tulipanes artesanales">
+                </div>
+
+                <span class="adorno-foto adorno-uno">♡</span>
+                <span class="adorno-foto adorno-dos">୨୧</span>
+            </div>
+
+        </div>
+
+        <!-- BENEFICIOS -->
+        <div class="inicio-beneficios">
+
+            <div>
+                <span>✿</span>
+                <h3>Hecho a mano</h3>
+                <p>Cada detalle elaborado con dedicación.</p>
+            </div>
+
+            <div>
+                <span>♡</span>
+                <h3>Diseños especiales</h3>
+                <p>Detalles para diferentes ocasiones.</p>
+            </div>
+
+            <div>
+                <span>🎀</span>
+                <h3>Personaliza tu regalo</h3>
+                <p>Elige el detalle que más te guste.</p>
+            </div>
+
+        </div>
+
+        <!-- ESENCIA -->
+        <div class="inicio-esencia">
+
+            <div class="esencia-imagen">
+                <img src="19.jpg" alt="Flores artesanales de PINK ESTH">
+            </div>
+
+            <div class="esencia-texto">
+                <span>UN POQUITO DE NOSOTROS</span>
+
+                <h2>Más que flores, una forma bonita de decir te quiero.</h2>
+
+                <p>
+                    En PINK ESTH creemos que los mejores regalos son
+                    aquellos que tienen un significado especial.
+                    Por eso creamos flores y accesorios artesanales
+                    que convierten cualquier ocasión en un momento
+                    inolvidable.
+                </p>
+
+                <button onclick="mostrarSeccion('flores')">
+                    CONOCE NUESTRAS FLORES →
+                </button>
+            </div>
+
+        </div>
+
+        <!-- COLECCIONES -->
+        <div class="inicio-colecciones">
+
+            <div class="inicio-titulo">
+                <span>ENCUENTRA TU DETALLE IDEAL</span>
+                <h2>Explora nuestras colecciones</h2>
+                <p>Hay un detalle especial esperando por ti.</p>
+            </div>
+
+            <div class="colecciones-grid">
+
+                <div class="coleccion-card">
+                    <img src="4.jpg" alt="Flores artesanales">
+
+                    <div class="coleccion-info">
+                        <h3>Flores de limpiapipas</h3>
+                        <p>Ramos llenos de color y creatividad.</p>
+                        <button onclick="mostrarSeccion('flores')">
+                            EXPLORAR COLECCIÓN →
+                        </button>
+                    </div>
+                </div>
+
+                <div class="coleccion-card">
+                    <img src="14.jpg" alt="Flores con peluches">
+
+                    <div class="coleccion-info">
+                        <h3>Flores + peluches</h3>
+                        <p>Una combinación perfecta para regalar.</p>
+                        <button onclick="mostrarSeccion('peluches')">
+                            VER DISEÑOS →
+                        </button>
+                    </div>
+                </div>
+
+                <div class="coleccion-card">
+                    <img src="9.jpg" alt="Llaveros artesanales">
+
+                    <div class="coleccion-info">
+                        <h3>Llaveros artesanales</h3>
+                        <p>Pequeños accesorios con mucho encanto.</p>
+                        <button onclick="mostrarSeccion('llaveros')">
+                            DESCUBRIR MÁS →
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- DESTACADOS -->
+        <div class="inicio-destacados">
+
+            <div class="inicio-titulo">
+                <span>CREACIONES ESPECIALES ♡</span>
+                <h2>Algunos de nuestros favoritos</h2>
+                <p>Conoce algunos de los diseños que puedes regalar.</p>
+            </div>
+
+            <div class="destacados-grid">
+
+                <div class="destacado-card">
+                    <img src="6.jpg" alt="Ramo de rosas">
+                    <h3>Regalos personalizados</h3>
+                    <p>Un clásico que nunca pasa de moda.</p>
+                    <button onclick="pedir('Regalos personalizados')">ME INTERESA</button>
+                </div>
+
+                <div class="destacado-card">
+                    <img src="10.jpg" alt="Ramo de tulipanes">
+                    <h3>Llaveros artesanales</h3>
+                    <p>Un detalle delicado y especial.</p>
+                    <button onclick="pedir('Llaveros artesanales')">ME INTERESA</button>
+                </div>
+
+                <div class="destacado-card">
+                    <img src="5.jpg" alt="Girasoles artesanales">
+                    <h3>Canastitas</h3>
+                    <p>Un regalo lleno de alegría.</p>
+                    <button onclick="pedir('Canastitas')">ME INTERESA</button>
+                </div>
+
+                <div class="destacado-card">
+                    <img src="2.jpg" alt="Ramo de flores variadas">
+                    <h3>Flores variadas</h3>
+                    <p>Diseños que puedes personalizar.</p>
+                    <button onclick="pedir('Flores variadas')">ME INTERESA</button>
+                </div>
+
+            </div>
+
+            <button class="boton-ver-todo" onclick="mostrarSeccion('catalogo')">
+                VER TODO EL CATÁLOGO →
+            </button>
+
+        </div>
+
+        <!-- PERSONALIZACIÓN -->
+        <div class="inicio-personalizado">
+
+            <div>
+                <span>UN REGALO HECHO PARA TI ♡</span>
+
+                <h2>¿Tienes una idea especial?</h2>
+
+                <p>
+                    Cuéntanos qué tienes en mente y conversemos sobre
+                    cómo crear un detalle personalizado para esa ocasión.
+                </p>
+
+                <button onclick="contactar()">
+                    QUIERO PERSONALIZAR MI REGALO →
+                </button>
+            </div>
+
+            <div class="personalizado-decoracion">🎀</div>
+
+        </div>
+
+    </section>
+
+    <!-- FLORES -->
+    <section id="flores" class="pagina">
+
+        <div class="titulo-seccion">
+            <span>୨୧</span>
+            <h2>Flores de limpiapipas</h2>
+            <p>Flores hechas a mano para durar mucho más.</p>
+        </div>
+
+        <div class="productos">
+
+            <div class="producto">
+                <img src="3.jpg" alt="Ramo de rosas">
+                <h3>Ramo de rosas</h3>
+                <p>Rosas artesanales ideales para sorprender.</p>
+                <button onclick="pedir('Ramo de rosas')">Consultar pedido</button>
+            </div>
+
+            <div class="producto">
+                <img src="4.jpg" alt="Tulipanes">
+                <h3>Tulipanes</h3>
+                <p>Tulipanes delicados y llenos de color.</p>
+                <button onclick="pedir('Tulipanes')">Consultar pedido</button>
+            </div>
+
+            <div class="producto">
+                <img src="1.jpg" alt="Girasoles">
+                <h3>Girasoles</h3>
+                <p>Un detalle alegre para cualquier ocasión.</p>
+                <button onclick="pedir('Girasoles')">Consultar pedido</button>
+            </div>
+
+            <div class="producto">
+                <img src="2.jpg" alt="Flores variadas">
+                <h3>Flores variadas</h3>
+                <p>Diseños personalizados a tu gusto.</p>
+                <button onclick="pedir('Flores variadas')">Consultar pedido</button>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FLORES + PELUCHES -->
+    <section id="peluches" class="pagina">
+
+        <div class="titulo-seccion">
+            <span>୨୧</span>
+            <h2>Flores + peluches</h2>
+            <p>Dos detalles especiales en un solo regalo.</p>
+        </div>
+
+        <div class="productos">
+
+            <div class="producto">
+                <img src="14.jpg" alt="Ramo con osito">
+                <h3>Ramo con osito</h3>
+                <p>Un ramo acompañado de un tierno osito.</p>
+                <button onclick="pedir('Ramo con osito')">Consultar pedido</button>
+            </div>
+
+            <div class="producto">
+                <img src="15.jpg" alt="Flores con peluche">
+                <h3>Flores con peluche</h3>
+                <p>Una combinación perfecta para regalar.</p>
+                <button onclick="pedir('Flores con peluche')">Consultar pedido</button>
+            </div>
+
+            <div class="producto">
+                <img src="16.jpg" alt="Regalo personalizado">
+                <h3>Regalo personalizado</h3>
+                <p>Un detalle creado especialmente para esa persona.</p>
+                <button onclick="pedir('Regalo personalizado')">Consultar pedido</button>
+            </div>
+
+            <div class="producto">
+                <img src="17.jpg" alt="Ramo con peluche">
+                <h3>Ramo con peluche</h3>
+                <p>Un regalo bonito y lleno de cariño.</p>
+                <button onclick="pedir('Ramo con peluche')">Consultar pedido</button>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- LLAVEROS -->
+    <section id="llaveros" class="pagina">
+
+        <div class="titulo-seccion">
+            <span>୨୧</span>
+            <h2>Llaveros artesanales</h2>
+            <p>Pequeños accesorios hechos con mucho amor.</p>
+        </div>
+
+        <div class="productos">
+
+            <div class="producto">
+                <img src="13.jpg" alt="Llavero de flor">
+                <h3>Llavero de flor</h3>
+                <p>Un pequeño detalle floral para llevar contigo.</p>
+                <button onclick="pedir('Llavero de flor')">Consultar pedido</button>
+            </div>
+
+            <div class="producto">
+                <img src="12.jpg" alt="Llavero de corazón">
+                <h3>Llavero de corazón</h3>
+                <p>Un accesorio especial para regalar.</p>
+                <button onclick="pedir('Llavero de corazón')">Consultar pedido</button>
+            </div>
+
+            <div class="producto">
+                <img src="9.jpg" alt="Llavero de animalito">
+                <h3>Llavero de animalito</h3>
+                <p>Diseños pequeños y adorables.</p>
+                <button onclick="pedir('Llavero de animalito')">Consultar pedido</button>
+            </div>
+
+            <div class="producto">
+                <img src="10.jpg" alt="Llavero personalizado">
+                <h3>Llavero personalizado</h3>
+                <p>Elige un diseño especial a tu gusto.</p>
+                <button onclick="pedir('Llavero personalizado')">Consultar pedido</button>
+            </div>
+
+        </div>
+
+    </section>
+
+   
+<!-- OTROS REGALOS -->
+<section id="regalos" class="pagina">
+
+    <div class="titulo-seccion">
+        <span>DETALLES ESPECIALES ♡</span>
+        <h2>Otros regalos</h2>
+        <p>Pequeños detalles hechos con amor para sorprender a alguien especial.</p>
+    </div>
+
+    <div class="productos">
+
+        <div class="producto">
+            <img src="7.jpg" alt="Mini macetas">
+            <h3>Mini macetas</h3>
+            <p>Mini macetas personalizadas.</p>
+            <button onclick="pedir('Mini macetas')">Consultar precio</button>
+        </div>
+
+        <div class="producto">
+            <img src="8.jpg" alt="Porta lapiceros">
+            <h3>Porta lapiceros</h3>
+            <p>Porta lapiceros con diseños creativos y detalles especiales para regalar.</p>
+            <button onclick="pedir('Porta lapiceros')">Consultar precio</button>
+        </div>
+
+        <div class="producto">
+            <img src="5.jpg" alt="Canastitas decoradas">
+            <h3>Canastitas</h3>
+            <p>Canastitas decorativas con detalles personalizados para cualquier ocasión.</p>
+            <button onclick="pedir('Canastitas')">Consultar precio</button>
+        </div>
+
+        <div class="producto">
+            <img src="6.jpg" alt="Regalos personalizados">
+            <h3>Regalos personalizados</h3>
+            <p>Detalles preparados especialmente para esa persona que quieres sorprender.</p>
+            <button onclick="pedir('Regalos personalizados')">Consultar precio</button>
+        </div>
+
+    </div>
+</section>
+    <!-- CONTACTO -->
+    <section id="contacto" class="pagina">
+
+        <div class="contacto">
+            <span>୨୧</span>
+            <h2>Hagamos algo especial</h2>
+            <p>
+                ¿Te gustó alguno de nuestros diseños?
+                Escríbenos para consultar precios, disponibilidad
+                o personalizar tu pedido.
+            </p>
+
+            <button class="boton" onclick="contactar()">
+                Contactar por WhatsApp
+            </button>
+        </div>
+
+    </section>
+
+</main>
+
+<footer>
+    <h2>PINK ESTH ♡</h2>
+    <p>Detalles hechos a mano con amor.</p>
+    <p>© 2026 PINK ESTH. Todos los derechos reservados.</p>
+</footer>
+
+<script>
+    const telefono = "18494074262";
+
+    function mostrarSeccion(id) {
+        document.querySelectorAll(".pagina").forEach(seccion => {
+            seccion.classList.remove("activa");
+        });
+
+        if (id === "catalogo") {
+            document.getElementById("flores").classList.add("activa");
+            document.getElementById("peluches").classList.add("activa");
+            document.getElementById("llaveros").classList.add("activa");
+        } else {
+            document.getElementById(id).classList.add("activa");
+        }
+
+        document.getElementById("menu").classList.remove("mostrar");
+
+        window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function toggleMenu() {
+        document.getElementById("menu").classList.toggle("mostrar");
+    }
+
+   function pedir(producto) {
+    const flor = String.fromCodePoint(0x1F338);
+    const corazon = String.fromCodePoint(0x1F497);
+
+    const mensaje = "Holis " + flor +
+        ", me interesa realizar un pedido de " + producto +
+        ". ¿Cuál es su precio y disponibilidad? " + corazon;
+
+    const enlace = "https://api.whatsapp.com/send?phone=" + telefono +
+                   "&text=" + encodeURIComponent(mensaje);
+
+    window.open(enlace, "_blank");
+}
+
+   function contactar() {
+    const flor = String.fromCodePoint(0x1F338);
+    const corazon = String.fromCodePoint(0x1F497);
+
+    const mensaje = "Holis " + flor +
+        ", quiero información sobre los productos de PINK ESTH " + corazon;
+
+    const enlace = "https://api.whatsapp.com/send?phone=" + telefono +
+                   "&text=" + encodeURIComponent(mensaje);
+
+    window.open(enlace, "_blank");
+}
+</script>
+
+</body>
+</html>
